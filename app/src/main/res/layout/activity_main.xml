@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F5F7FA">
+
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/ic_menu_my_calendar"
+        android:tint="#1A237E"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Attendance Management"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mobile Application Development Project"
+        android:textSize="14sp"
+        android:textColor="#616161"
+        android:layout_marginBottom="32dp" />
+
+    <EditText
+        android:id="@+id/etCourseName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Course Name (e.g., Mobile Application)"
+        android:textColor="#000000"
+        android:textColorHint="#B0BEC5"
+        android:inputType="text"
+        android:padding="14dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/etDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tap to Select Date"
+        android:textColor="#000000"
+        android:textColorHint="#B0BEC5"
+        android:focusable="false"
+        android:clickable="true"
+        android:padding="14dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnStartAttendance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start Attendance"
+        android:textSize="17sp"
+        android:padding="12dp"
+        android:backgroundTint="#1A237E"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnViewHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Attendance History"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="#455A64"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:id="@+id/tvHeaderInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Course - Date"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etSearchStudent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search by student name or ID..."
+        android:textColor="#000000"
+        android:textColorHint="#757575"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:drawablePadding="8dp"
+        android:padding="10dp"
+        android:background="@android:drawable/edit_text"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <EditText
+            android:id="@+id/etNewStudentName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Add new student name..."
+            android:textColor="#000000"
+            android:textColorHint="#757575"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnAddStudent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ Add"
+            android:layout_marginStart="6dp"
+            android:backgroundTint="#1A237E"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <CheckBox
+        android:id="@+id/cbSelectAll"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mark All Present"
+        android:textStyle="bold"
+        android:textColor="#2E7D32"
+        android:layout_marginBottom="6dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvStudents"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnSaveAttendance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save and View Summary"
+        android:textSize="17sp"
+        android:padding="12dp"
+        android:backgroundTint="#2E7D32"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
